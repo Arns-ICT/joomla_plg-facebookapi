@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<extension type="plugin" group="system" method="upgrade" version="5.0">
+	<name>plg_system_facebookapi</name>
+	<author>Arns ICT</author>
+	<creationDate>2025-10-05</creationDate>
+	<copyright>(C) 2025 Arns ICT</copyright>
+	<license>GNU General Public License version 3 or later; see LICENSE</license>
+	<authorEmail>mail@tomarns.nl</authorEmail>
+	<authorUrl>www.tomarns.nl</authorUrl>
+	<version>1.0.0</version>
+	<description>Facebook API for the Facebook Modules</description>
+
+	<files>
+		<filename plugin="facebookapi">facebookapi.php</filename>
+	</files>
+
+	<updateservers>
+		<server type="extension" name="Facebook API plugin">https://raw.githubusercontent.com/Arns-ICT/joomla_pkgs-updates/refs/heads/main/plg_facebookapi.xml</server>
+	</updateservers>
+
+	<config>
+		<fields name="params">
+			<fieldset name="basic">
+				<field
+					name="gdpr_status"
+					type="radio"
+					label="Enable the GDPR check"
+					class="switcher"
+					default="0"
+					filter="integer"
+				>
+					<option value="0">JOFF</option>
+					<option value="1">JON</option>
+				</field>
+				<field
+					name="gdpr_cookie_name"
+					type="text"
+					label="The name of the GDPR cookie"
+					default="cookieconsent_status"
+				/>
+				<field
+					name="gdpr_cookie_value"
+					type="text"
+					label="The value of the GDPR cookie when loading is allowed"
+					default="allow"
+				/>
+			</fieldset>
+		</fields>
+	</config>
+</extension>
