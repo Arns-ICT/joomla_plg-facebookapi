@@ -3,12 +3,12 @@
 <extension type="plugin" group="system" method="upgrade" version="5.0">
 	<name>plg_system_facebookapi</name>
 	<author>Arns ICT</author>
-	<creationDate>2025-10-05</creationDate>
+	<creationDate>2025-10-09</creationDate>
 	<copyright>(C) 2025 Arns ICT</copyright>
 	<license>GNU General Public License version 3 or later; see LICENSE</license>
-	<authorEmail>mail@tomarns.nl</authorEmail>
-	<authorUrl>www.tomarns.nl</authorUrl>
-	<version>1.0.0</version>
+	<authorEmail>tom@arnsict.nl</authorEmail>
+	<authorUrl>www.arnsict.nl</authorUrl>
+	<version>1.0.1</version>
 	<description>Facebook API for the Facebook Modules</description>
 
 	<files>
